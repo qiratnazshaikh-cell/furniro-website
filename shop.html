@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="shop.css">
+    <title>Funiro-shop </title>
+</head>
+
+<body>
+    <!-- for navigation bar -->
+    <header class="navbar">
+        <!-- logo -->
+        <div class="logo-container">
+            <img src="images/logo2.png" alt="logo">
+            <span>Funiro</span>
+        </div>
+        <!-- navigation links -->
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <!-- for Utility icons -->
+        <div class="nav-icons">
+            <i class="fa-regular fa-user" title="Profile"></i>
+            <i class="fa-solid fa-magnifying-glass" title="Search"></i>
+            <i class="fa-regular fa-heart" title="Favorites"></i>
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+        </div>
+    </header>
+
+
+    <!-- ------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- shop banner -->
+    <section class="shop-banner">
+        <div class="banner-content">
+            <div class="banner-logo">
+                <img src="images/logo2.png" alt="Funiro logo Icon">
+            </div>
+            <h1 class="banner-title">SHOP</h1>
+            <nav class="banner-breadcrumb">
+                <a href="index.html">Home</a> > <span>Shop</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Filter Bar Section -->
+    <section class="filter-bar">
+        <div class="filter-container">
+
+            <div class="filter-left">
+                <div class="filter-button">
+                    <i class="fas fa-sliders-h"></i>
+                    <span>Filter</span>
+                </div>
+
+                <div class="view-icons">
+                    <i class="fas fa-th-large active"></i> <i class="fas fa-list"></i>
+                </div>
+                <span class="filter-divider">|</span>
+
+                <p class="results-text">
+                    showing 1-16 of 32 results
+                </p>
+            </div>
+
+            <div class="filter-left">
+                <div class="show-amount">
+                    <label>Show</label>
+                    <input type="number" value="16" min="1">
+                </div>
+
+                <div class="sort-by">
+                    <label>Short by</label>
+                    <select>
+                        <Option value="default">Default</Option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest entries</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- product section -->
+    
+    <section class="products-section">
+
+        <div class="product-grid">
+
+
+            <!-- card 1 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <a href="singleproduct.html">
+                        <img src="images/grid-img1.jpg" alt="Aurelia Rattan Accent Chair" class="product-image">
+                    </a>
+                    <span class="badge badge-discount">-30%</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">
+                             <a href="cart.html">Add to Cart</a>
+                        </button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">
+                        <a href="singleproduct.html">
+                            Aurelia Rattan
+                        </a>
+                    </h3>
+                    <p class="product-subtitle"> Lounge Chair</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 13,500</span>
+                        <span class="old-price">Rs. 45,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- card 2 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img2.jpg" alt="Levantine Rattan Sideboard" class="product-image">
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Levantine Rattan</h3>
+                    <p class="product-subtitle">Sideboard</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 89,999<span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- card 3 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img3.jpg" alt="Verdant velvet sofa" class="product-image">
+
+                    <span class="badge badge-discount">-50%</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Verdant velvet </h3>
+                    <p class="product-subtitle">Sofa</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 72,500</span>
+                        <span class="old-price">Rs. 145,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- card 4 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img4.jpg" alt="Ethereal curve sofa" class="product-image">
+
+                    <span class="badge badge-new">New</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Ethereal Curve</h3>
+                    <p class="product-subtitle">Sofa</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 185,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- card 5 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img5.jpg" alt="Nordic lounge chair" class="product-image">
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Nordic Lounge</h3>
+                    <p class="product-subtitle">Chair</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 35,000<span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- card 6 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img6.jpg" alt="Terra lounge sofa" class="product-image">
+
+                    <span class="badge badge-new">New</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Terra Lounge</h3>
+                    <p class="product-subtitle">Sofa</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 165,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- card 7 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img7.jpg" alt="Solstice velvet chair" class="product-image">
+
+                    <span class="badge badge-discount">-50%</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Solstice Velvet </h3>
+                    <p class="product-subtitle"> Lounge Chair</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 19,250</span>
+                        <span class="old-price">Rs. 38,500</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- card 8 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img8.jpg" alt="Serene Haven sofa" class="product-image">
+
+                    <span class="badge badge-new">New</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Serene Haven</h3>
+                    <p class="product-subtitle">Sofa</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 155,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+            <!-- card 9 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img1.jpg" alt="Aurelia Rattan Accent Chair" class="product-image">
+
+                    <span class="badge badge-discount">-30%</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Aurelia Rattan </h3>
+                    <p class="product-subtitle"> Lounge Chair</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 13,500</span>
+                        <span class="old-price">Rs. 45,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- card 10 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img2.jpg" alt="Levantine Rattan Sideboard" class="product-image">
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Levantine Rattan</h3>
+                    <p class="product-subtitle">Sideboard</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 89,999<span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- card 11 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img3.jpg" alt="Verdant velvet sofa" class="product-image">
+
+                    <span class="badge badge-discount">-50%</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Verdant velvet </h3>
+                    <p class="product-subtitle">Sofa</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 72,500</span>
+                        <span class="old-price">Rs. 145,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- card 12 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img4.jpg" alt="Ethereal curve sofa" class="product-image">
+
+                    <span class="badge badge-new">New</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Ethereal Curve</h3>
+                    <p class="product-subtitle">Sofa</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 185,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- card 13 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img5.jpg" alt="Nordic lounge chair" class="product-image">
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Nordic Lounge</h3>
+                    <p class="product-subtitle">Chair</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 35,000<span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- card 14 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img6.jpg" alt="Terra lounge sofa" class="product-image">
+
+                    <span class="badge badge-new">New</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Terra Lounge</h3>
+                    <p class="product-subtitle">Sofa</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 165,000</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- card 15 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img7.jpg" alt="Solstice velvet chair" class="product-image">
+
+                    <span class="badge badge-discount">-50%</span>
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h3 class="product-name">Solstice Velvet </h3>
+                    <p class="product-subtitle"> Lounge Chair</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 19,250</span>
+                        <span class="old-price">Rs. 38,500</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- card 16 -->
+            <div class="product-card">
+
+                <div class="product-img-container">
+                    <img src="images/grid-img8.jpg" alt="Serene Haven sofa" class="product-image">
+
+                    <span class="badge badge-new">New</span>
+
+
+
+                    <div class="product-overlay">
+                        <button class="add-to-cart-btn">Add to cart</button>
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+                            <button class="action-btn"><i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                Compare</button>
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Serene Haven</h3>
+                    <p class="product-subtitle">Sofa</p>
+                    <div class="price-container">
+                        <span class="current-price">Rs. 155,000</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- pagination section -->
+
+        <section class="pagination-section">
+
+            <div class="pagination">
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next</a>
+            </div>
+
+        </section>
+
+
+        <!-- Features Section -->
+        <section class="features-section">
+
+            <div class="features-container">
+
+                <!-- Feature 1 -->
+                <div class="feature-box">
+                    <i class="fa-solid fa-trophy"></i>
+
+                    <div class="feature-content">
+                        <h3>High Quality</h3>
+                        <p>Crafted from top materials</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-box">
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <div class="feature-content">
+                        <h3>Warranty Protection</h3>
+                        <p>Over 2 years</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-box">
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    <div class="feature-content">
+                        <h3>Free Shipping</h3>
+                        <p>Order over 150 $</p>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-box">
+                    <i class="fa-solid fa-headset"></i>
+
+                    <div class="feature-content">
+                        <h3>24 / 7 Support</h3>
+                        <p>Dedicated support</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- for footer -->
+        <footer class="footer">
+            <div class="footer-container">
+
+                <div class="footer-brand">
+                    <h3>Funiro.</h3>
+                    <p>
+                        400 university Drive Suite 200 coral <br>Gables, <br>FL 33134 USA
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-help">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Payment Options</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Privacy Policies</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <form>
+                        <input type="email" placeholder="Enter Your Email Address" required>
+                        <button type="submit">SUBSCRIBE</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>2023 Furino. All rights reserved</p>
+            </div>
+
+        </footer>
+</body>
+
+</html>

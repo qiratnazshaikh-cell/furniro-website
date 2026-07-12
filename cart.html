@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="cart.css">
+    <title>Cart page</title>
+</head>
+
+<body>
+    <!-- for navigation bar -->
+    <header class="navbar">
+        <!-- logo -->
+        <div class="logo-container">
+            <img src="images/logo2.png" alt="logo">
+            <span>Funiro</span>
+        </div>
+        <!-- navigation links -->
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="blog.htm">Blog</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <!-- for Utility icons -->
+        <div class="nav-icons">
+            <i class="fa-regular fa-user" title="Profile"></i>
+            <i class="fa-solid fa-magnifying-glass" title="Search"></i>
+            <i class="fa-regular fa-heart" title="Favorites"></i>
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- cart banner -->
+    <section class="cart-banner">
+        <div class="banner-content">
+            <div class="banner-logo">
+                <img src="images/logo2.png" alt="Funiro logo Icon">
+            </div>
+            <h1 class="banner-title">Cart</h1>
+            <nav class="banner-breadcrumb">
+                <a href="index.html">Home</a> > <span>Cart</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+   CART SECTION
+========================================================================== -->
+
+    <section class="cart-section">
+
+        <div class="cart-container">
+
+            <!-- Left Side -->
+            <div class="cart-items">
+
+                <!-- Heading -->
+                <div class="cart-heading">
+                    <p>Product</p>
+                    <p>Price</p>
+                    <p>Quantity</p>
+                    <p>Subtotal</p>
+                </div>
+
+                <!-- Product Row -->
+                <div class="cart-product">
+
+                    <div class="product-info">
+                        <img src="images/grid-img1.jpg" alt="Aurelia Rattan Accent Chair">
+                        <span>Aurelia Rattan</span>
+                    </div>
+
+                    <div class="product-price">
+                        Rs. 13,500.00
+                    </div>
+
+                    <div class="product-quantity">
+                        <input type="number" value="1" min="1">
+                    </div>
+
+                    <div class="product-subtotal">
+                        Rs. 13,500.00
+                    </div>
+
+                    <div class="product-remove">
+                        <i class="fa-solid fa-trash"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="cart-totals">
+
+                <h2>Cart Totals</h2>
+
+                <div class="total-row">
+                    <span>Subtotal</span>
+                    <span>Rs. 250,000.00</span>
+                </div>
+
+                <div class="total-row total-price">
+                    <span>Total</span>
+                    <span>Rs. 250,000.00</span>
+                </div>
+
+                <button class="checkout-btn">
+                    <a href="checkout.html" class="checkout-btn">
+                        Check Out
+                    </a>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+
+        <div class="features-container">
+
+            <!-- Feature 1 -->
+            <div class="feature-box">
+                <i class="fa-solid fa-trophy"></i>
+
+                <div class="feature-content">
+                    <h3>High Quality</h3>
+                    <p>Crafted from top materials</p>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-box">
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <div class="feature-content">
+                    <h3>Warranty Protection</h3>
+                    <p>Over 2 years</p>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-box">
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <div class="feature-content">
+                    <h3>Free Shipping</h3>
+                    <p>Order over 150 $</p>
+                </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-box">
+                <i class="fa-solid fa-headset"></i>
+
+                <div class="feature-content">
+                    <h3>24 / 7 Support</h3>
+                    <p>Dedicated support</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- for footer -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h3>Funiro.</h3>
+                <p>
+                    400 university Drive Suite 200 coral <br>Gables, <br>FL 33134 USA
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-help">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Payment Options</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Privacy Policies</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <form>
+                    <input type="email" placeholder="Enter Your Email Address" required>
+                    <button type="submit">SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>2023 Furino. All rights reserved</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>
